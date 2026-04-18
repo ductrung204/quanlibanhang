@@ -1,0 +1,20 @@
+[
+    {
+        "ma": "\tSP001",
+        "ten": "Coca",
+        "don_gia": 15000.0,
+        "nguon_goc": "USA"
+    },
+    {
+        "ma": "SP002",
+        "ten": "Pepsi",
+        "don_gia": 14000.0,
+        "nguon_goc": "USA"
+    },
+    {
+        "ma": "SP003",
+        "ten": "Bánh mì",
+        "don_gia": 10000.0,
+        "nguon_goc": "VN"
+    }
+]

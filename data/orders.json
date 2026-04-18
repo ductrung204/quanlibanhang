@@ -1,0 +1,14 @@
+[
+    {
+        "ma_don_hang": "DH001",
+        "ma_khach_hang": "KH001",
+        "ngay_tao": "2026-04-18 07:46:33",
+        "chi_tiet": [
+            {
+                "ma_hang": "SP002",
+                "so_luong": 2
+            }
+        ],
+        "tong_tien": 28000.0
+    }
+]
